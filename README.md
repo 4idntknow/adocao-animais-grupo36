@@ -1,7 +1,7 @@
 # Adoção de Animais - Grupo 36
 
 ## Integrantes
-- Pietro (undead)
+- Pietro (4idntknow)
 - Pedro Asafe (pedro-asafe)
 - Kauã Rick (kauarick23)
 - Carlos Augusto (NeXaSC)
