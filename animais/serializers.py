@@ -11,7 +11,7 @@ class AnimalSerializer(serializers.ModelSerializer):
             'especie',
             'porte',
             'idade_meses',
-            'castrato',
+            'castrado',
             'status',
             'descricao',
             'criado_em'
