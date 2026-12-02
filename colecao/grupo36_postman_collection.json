@@ -1,0 +1,427 @@
+{
+  "info": {
+    "_postman_id": "60eaeff8-3736-41ae-94df-f833faa38927",
+    "name": "Grupo 36 - Animais",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "27963166"
+  },
+  "item": [
+    {
+      "name": "Listar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?ordering=-idade_meses",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "ordering",
+              "value": "-idade_meses"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar com dados válidos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Amora\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"medio\",\r\n    \"idade_meses\": 10,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Animal para teste de paginacao.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar quebrando cada validação",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Rex\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"medio\",\r\n    \"idade_meses\": -5,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Teste de idade invalida.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalhar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Id inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/9999/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "9999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Substituir, corpo completo",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Rex Atualizado\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"grande\",\r\n    \"idade_meses\": 30,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Animal atualizado pelo PUT.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Put sem um corpo obrigatório",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"grande\",\r\n    \"idade_meses\": 30,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Teste de PUT incompleto.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Alterar um campo só",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"descricao\": \"Rex teve sua descricao atualizada pelo PATCH.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?especie=cachorro",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "especie",
+              "value": "cachorro"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar por porte",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?porte=grande",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "porte",
+              "value": "grande"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar por status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?status=disponivel",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "disponivel"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Adotar um animal disponível",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/adotar/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            "adotar",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Adotar o mesmo de novo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/adotar/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            "adotar",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Resumo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/resumo/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "resumo",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verbo não permitido",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Remover",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Conferir a remoção",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000/api",
+      "type": "string"
+    },
+    {
+      "key": "animal_id",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}
