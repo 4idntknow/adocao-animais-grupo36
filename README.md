@@ -296,6 +296,11 @@ Resposta `200 OK`:
     ]
 }
 ```
+## Coleção e prints:
+
+[COLEÇÃO](colecao)
+
+[PRINTS](prints)
 
 ## Instalação e execução
 
