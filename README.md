@@ -1,10 +1,10 @@
 # Adoção de Animais - Grupo 36
 
 ## Integrantes
-- Pietro (4idntknow)
-- Pedro Asafe (pedro-asafe)
-- Kauã Rick (kauarick23)
-- Carlos Augusto (NeXaSC)
+- Enzo Pietro Silva Santos (4idntknow)
+- Pedro Asafe Soares Monteiro (pedro-asafe)
+- Kauã Rick Marques Cutrim (kauarick23)
+- Carlos Augusto Castro Holanda (NeXaSC)
 
 ## Descrição do problema
 
