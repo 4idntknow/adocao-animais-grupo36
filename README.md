@@ -86,17 +86,39 @@ Resposta `200 OK`:
 
 Requisição:
 ```json
-COLE AQUI
-```
+{{base_url}}/animais/  criar com dados válidos```
 
 Resposta `201 Created`:
 ```json
-COLE AQUI
+{
+    "id": 5,
+    "nome": "Amora",
+    "especie": "cachorro",
+    "porte": "medio",
+    "idade_meses": 10,
+    "castrado": true,
+    "status": "disponivel",
+    "descricao": "Animal para teste de paginacao.",
+    "criado_em": "2026-12-02T13:23:20.647171-03:00"
+}
 ```
 
 Resposta `400 Bad Request` (dados inválidos):
 ```json
-COLE AQUI
+{
+    "nome": "Amora",
+    "especie": "123",
+    "porte": "medio",
+    "idade_meses": 111110,
+    "castrado": true,
+    "status": "asd",
+    "descricao": "Animal para teste de paginacao."
+
+{
+    "status": [
+        "\"asd\" não é uma escolha válida."
+    ]
+}
 ```
 
 ---
@@ -105,17 +127,29 @@ COLE AQUI
 
 Requisição:
 ```http
-GET /api/animais/1/
+GET /api/animais/2/
 ```
 
 Resposta `200 OK`:
 ```json
-COLE AQUI
+{
+    "id": 2,
+    "nome": "arthur",
+    "especie": "Pitbull",
+    "porte": "grande",
+    "idade_meses": 12,
+    "castrado": true,
+    "status": "disponivel",
+    "descricao": "auau",
+    "criado_em": "2026-12-01T12:13:57.924607-03:00"
+}
 ```
 
 Resposta `404 Not Found`:
 ```json
-COLE AQUI
+{
+    "detail": "No Animal matches the given query."
+}
 ```
 
 ---
@@ -124,17 +158,31 @@ COLE AQUI
 
 Requisição:
 ```json
-COLE AQUI
+{{base_url}}/animais/{{animal_id}}/
 ```
 
 Resposta `200 OK`:
 ```json
-COLE AQUI
+{
+    "id": 1,
+    "nome": "Rex Atualizado",
+    "especie": "cachorro",
+    "porte": "grande",
+    "idade_meses": 30,
+    "castrado": true,
+    "status": "disponivel",
+    "descricao": "Animal atualizado pelo PUT.",
+    "criado_em": "2026-12-01T12:13:20.662108-03:00"
+}
 ```
 
 Resposta `400 Bad Request` (corpo incompleto):
 ```json
-COLE AQUI
+{
+    "nome": [
+        "Este campo é obrigatório."
+    ]
+}
 ```
 
 ---
@@ -143,12 +191,22 @@ COLE AQUI
 
 Requisição:
 ```json
-COLE AQUI
+{{base_url}}/animais/{{animal_id}}/
 ```
 
 Resposta `200 OK`:
 ```json
-COLE AQUI
+{
+    "id": 1,
+    "nome": "Rex Atualizado",
+    "especie": "cachorro",
+    "porte": "grande",
+    "idade_meses": 30,
+    "castrado": true,
+    "status": "disponivel",
+    "descricao": "Rex teve sua descricao atualizada pelo PATCH.",
+    "criado_em": "2026-12-01T12:13:20.662108-03:00"
+}
 ```
 
 ---
@@ -168,17 +226,29 @@ Resposta `204 No Content` (sem corpo).
 
 Requisição:
 ```http
-POST /api/animais/1/adotar/
+{{base_url}}/animais/{{animal_id}}/adotar/
 ```
 
 Resposta `200 OK`:
 ```json
-COLE AQUI
+{
+    "id": 4,
+    "nome": "Rex",
+    "especie": "cachorro",
+    "porte": "medio",
+    "idade_meses": 12,
+    "castrado": true,
+    "status": "adotado",
+    "descricao": "Animal docil",
+    "criado_em": "2026-12-02T00:29:27.118001-03:00"
+}
 ```
 
 Resposta `409 Conflict` (animal já adotado):
 ```json
-COLE AQUI
+{
+    "erro": "Animal não pode ser adotado."
+}
 ```
 
 ---
@@ -192,7 +262,39 @@ GET /api/animais/resumo/
 
 Resposta `200 OK`:
 ```json
-COLE AQUI
+{
+    "total": 4,
+    "por_status": [
+        {
+            "status": "adotado",
+            "total": 1
+        },
+        {
+            "status": "disponivel",
+            "total": 3
+        }
+    ],
+    "por_especie": [
+        {
+            "especie": "Pitbull",
+            "total": 1
+        },
+        {
+            "especie": "cachorro",
+            "total": 3
+        }
+    ],
+    "por_porte": [
+        {
+            "porte": "grande",
+            "total": 1
+        },
+        {
+            "porte": "medio",
+            "total": 3
+        }
+    ]
+}
 ```
 
 ## Instalação e execução
