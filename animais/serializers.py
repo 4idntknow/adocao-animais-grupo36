@@ -1,22 +1,25 @@
 from rest_framework import serializers
 from .models import Animal, Abrigo, Adotante, Adocao
 
+
 class AbrigoSerializer(serializers.ModelSerializer):
     class Meta:
         model = Abrigo
-        fields = ['id', 'nome', 'cidade', 'estado', 'telefone', 'email', 'website', 'capacidade_maxima', 'ativo', 'criado_em']
-        read_only_fields = ['id', 'criado_em']
+        fields = ['id', 'nome', 'endereco', 'telefone', 'capacidade']
+        read_only_fields = ['id']
+
 
 class AdotanteSerializer(serializers.ModelSerializer):
     class Meta:
         model = Adotante
-        fields = ['id', 'nome', 'cpf', 'email', 'telefone', 'cidade', 'estado', 'perfil_aprovado', 'observacoes', 'criado_em']
-        read_only_fields = ['id', 'criado_em']
+        fields = ['id', 'nome', 'cpf', 'telefone', 'possui_outros_animais']
+        read_only_fields = ['id']
 
     def validate_cpf(self, value):
         if len(value) != 11 or not value.isdigit():
             raise serializers.ValidationError("CPF deve ter 11 dígitos.")
         return value
+
 
 class AnimalSerializer(serializers.ModelSerializer):
     class Meta:
@@ -40,18 +43,16 @@ class AnimalSerializer(serializers.ModelSerializer):
                 raise serializers.ValidationError("Animal já existe na base de dados.")
         return dados
 
+
 class AdocaoSerializer(serializers.ModelSerializer):
     class Meta:
         model = Adocao
-        fields = ['id', 'animal', 'adotante', 'abrigo', 'codigo', 'data_adocao', 'status', 'observacoes']
+        fields = ['id', 'animal', 'adotante', 'data_adocao', 'status', 'termo_assinado', 'observacoes']
         read_only_fields = ['id', 'data_adocao']
 
     def validate(self, dados):
         animal = dados.get('animal', self.instance.animal if self.instance else None)
-        abrigo = dados.get('abrigo', self.instance.abrigo if self.instance else None)
         if animal and animal.status == 'adotado':
             if not self.instance or self.instance.animal != animal:
                 raise serializers.ValidationError("Animal já adotado.")
-        if animal and abrigo and animal.abrigo != abrigo:
-            raise serializers.ValidationError("Abrigo da adoção diferente do abrigo do animal.")
         return dados
