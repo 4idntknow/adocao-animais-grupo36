@@ -18,9 +18,13 @@ class AnimalAdmin(admin.ModelAdmin):
     list_display = ('id', 'nome', 'especie', 'porte', 'idade_meses', 'castrado', 'status', 'criado_em')
     list_filter = ('especie','porte', 'status', 'castrado')
     search_fields = ('nome', 'especie', 'descricao')
+    readonly_fields = ('criado_em',)
+    list_per_page = 20
 
 @admin.register(Adocao)
 class AdocaoAdmin(admin.ModelAdmin):
     list_display = ('id', 'animal', 'adotante','termo_assinado', 'data_adocao')
     list_filter = ('status','termo_assinado', 'data_adocao')
     search_fields = ('animal__nome', 'adotante__nome', 'adotante__cpf')
+    readonly_fields = ('data_adocao',)
+    list_per_page = 20
