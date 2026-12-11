@@ -27,11 +27,16 @@ class AnimalSerializer(serializers.ModelSerializer):
         fields = ['id', 'nome', 'especie', 'porte', 'idade_meses', 'castrado', 'status', 'descricao', 'abrigo', 'criado_em']
         read_only_fields = ['id', 'criado_em']
 
-    def validate_nome(self, value):
+    def validate_idade_meses(self, value):
+        if value < 0:
+            raise serializers.ValidationError("A idade deve ser maior ou igual a 0.")
+        return value
+
+        def validate_nome(self, value):
         if len(value.strip()) < 2:
             raise serializers.ValidationError("O nome do animal deve ter pelo menos 2 caracteres.")
         return value.strip()
-
+        
     def validate(self, dados):
         nome = dados.get('nome', self.instance.nome if self.instance else None)
         especie = dados.get('especie', self.instance.especie if self.instance else None)
