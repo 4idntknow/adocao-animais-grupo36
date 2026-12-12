@@ -1,0 +1,1404 @@
+{
+  "info": {
+    "_postman_id": "60eaeff8-3736-41ae-94df-f833faa38927",
+    "name": "Grupo 36 - Animais",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "27963166"
+  },
+  "item": [
+    {
+      "name": "Abrigos",
+      "item": [
+        {
+          "name": "Listar abrigos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar abrigo",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Abrigo Esperança\",\r\n    \"endereco\": \"Rua das Flores, 100\",\r\n    \"telefone\": \"98999999999\",\r\n    \"capacidade\": 50\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detalhar abrigo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Substituir abrigo",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Abrigo Esperança Renovado\",\r\n    \"endereco\": \"Rua das Palmeiras, 200\",\r\n    \"telefone\": \"98888888888\",\r\n    \"capacidade\": 80\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Alterar abrigo",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"capacidade\": 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover abrigo",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Adotantes",
+      "item": [
+        {
+          "name": "Listar adotantes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adotante",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Maria Silva\",\r\n    \"cpf\": \"12345678901\",\r\n    \"telefone\": \"98999999999\",\r\n    \"possui_outros_animais\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detalhar adotante",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Substituir adotante",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Maria Silva Santos\",\r\n    \"cpf\": \"12345678901\",\r\n    \"telefone\": \"98888888888\",\r\n    \"possui_outros_animais\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Alterar adotante",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"possui_outros_animais\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover adotante",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Adoções",
+      "item": [
+        {
+          "name": "Listar adoções",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 1,\r\n    \"adotante\": 2,\r\n    \"status\": \"em_analise\",\r\n    \"termo_assinado\": false,\r\n    \"observacoes\": \"Adocao para testes de exclusao protegida.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detalhar adoção",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Substituir adoção",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 1,\r\n    \"adotante\": 2,\r\n    \"status\": \"em_analise\",\r\n    \"termo_assinado\": true,\r\n    \"observacoes\": \"Adocao atualizada pelo PUT.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Alterar adoção",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"observacoes\": \"Adocao atualizada pelo PATCH.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover adoção",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Relacionamentos e Validações",
+      "item": [
+        {
+          "name": "Criar animal com abrigo inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Thor\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"grande\",\r\n    \"idade_meses\": 36,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Teste de abrigo inexistente.\",\r\n    \"abrigo\": 999999\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animais/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animais",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filtrar animais por abrigo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animais/?abrigo=2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animais",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "abrigo",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adotante com CPF inválido",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Joao Santos\",\r\n    \"cpf\": \"12345\",\r\n    \"telefone\": \"98777777777\",\r\n    \"possui_outros_animais\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adotante com CPF duplicado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Joao Santos\",\r\n    \"cpf\": \"12345678901\",\r\n    \"telefone\": \"98777777777\",\r\n    \"possui_outros_animais\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover abrigo em uso",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/abrigos/2/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "abrigos",
+                "2",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover adotante em uso",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adotantes/2/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adotantes",
+                "2",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remover animal em uso",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animais/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animais",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção com animal inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 999999,\r\n    \"adotante\": 2,\r\n    \"status\": \"em_analise\",\r\n    \"termo_assinado\": false,\r\n    \"observacoes\": \"Teste de animal inexistente.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção com adotante inexistente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 1,\r\n    \"adotante\": 999999,\r\n    \"status\": \"em_analise\",\r\n    \"termo_assinado\": false,\r\n    \"observacoes\": \"Teste de adotante inexistente.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção aprovada",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 4,\r\n    \"adotante\": 2,\r\n    \"status\": \"aprovada\",\r\n    \"termo_assinado\": true,\r\n    \"observacoes\": \"Teste de adocao aprovada.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verificar status do animal após adoção aprovada",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animais/4/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animais",
+                "4",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção concluída",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 3,\r\n    \"adotante\": 2,\r\n    \"status\": \"concluida\",\r\n    \"termo_assinado\": true,\r\n    \"observacoes\": \"Teste de adocao concluida.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verificar animal após adoção concluída",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animais/3/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animais",
+                "3",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar adoção para animal já adotado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"animal\": 4,\r\n    \"adotante\": 2,\r\n    \"status\": \"em_analise\",\r\n    \"termo_assinado\": false,\r\n    \"observacoes\": \"Teste de adocao para animal ja adotado.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/adocoes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "adocoes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Listar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "ordering",
+              "value": "-idade_meses"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar com dados válidos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Max\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"medio\",\r\n    \"idade_meses\": 24,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Animal para evidencia da Entrega 2.\",\r\n    \"abrigo\": 2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/animais/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar quebrando cada validação",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Rex\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"medio\",\r\n    \"idade_meses\": -5,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Teste de idade invalida.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalhar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/12/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "12",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Id inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/9999/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "9999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Substituir, corpo completo",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Rex Atualizado\",\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"grande\",\r\n    \"idade_meses\": 30,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Animal atualizado pelo PUT.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Put sem um corpo obrigatório",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"especie\": \"cachorro\",\r\n    \"porte\": \"grande\",\r\n    \"idade_meses\": 30,\r\n    \"castrado\": true,\r\n    \"status\": \"disponivel\",\r\n    \"descricao\": \"Teste de PUT incompleto.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Alterar um campo só",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"descricao\": \"Rex teve sua descricao atualizada pelo PATCH.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?especie=cachorro",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "especie",
+              "value": "cachorro"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar por porte",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?porte=grande",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "porte",
+              "value": "grande"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar por status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/?status=disponivel",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "disponivel"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Adotar um animal disponível",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/adotar/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            "adotar",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Adotar o mesmo de novo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/adotar/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            "adotar",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Resumo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/resumo/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "resumo",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verbo não permitido",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Remover",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Conferir a remoção",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/animais/{{animal_id}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "animais",
+            "{{animal_id}}",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "animal_id",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}
