@@ -5,6 +5,7 @@ from .models import Abrigo, Adocao, Adotante, Animal
 @admin.register(Abrigo)
 class AbrigoAdmin(admin.ModelAdmin):
     list_display = ('id', 'nome', 'endereco', 'telefone', 'capacidade')
+    list_filter = ('capacidade',)
     search_fields = ('nome', 'endereco', 'telefone')
 
 @admin.register(Adotante)
@@ -15,8 +16,8 @@ class AdotanteAdmin(admin.ModelAdmin):
 
 @admin.register(Animal)
 class AnimalAdmin(admin.ModelAdmin):
-    list_display = ('id', 'nome', 'especie', 'porte', 'idade_meses', 'castrado', 'status', 'criado_em')
-    list_filter = ('especie','porte', 'status', 'castrado')
+    list_display = ('id', 'nome', 'especie', 'porte', 'idade_meses', 'castrado', 'status', 'abrigo', 'criado_em')
+    list_filter = ('especie', 'porte', 'status', 'castrado', 'abrigo')
     search_fields = ('nome', 'especie', 'descricao')
     readonly_fields = ('criado_em',)
     list_per_page = 20
